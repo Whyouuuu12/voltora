@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Gaming Devices sample illustration">
+  <rect width="800" height="800" fill="#F5F7FB"/>
+  <circle cx="640" cy="150" r="130" fill="#C9DBFF" opacity="0.55"/>
+  <circle cx="120" cy="650" r="90" fill="#C9DBFF" opacity="0.4"/>
+  <g transform="rotate(-4 400 400)">
+          <path d="M220 430 C220 250 580 250 580 430" fill="none" stroke="#12305E" stroke-width="46" stroke-linecap="round"/>
+          <rect x="180" y="390" width="120" height="190" rx="52" fill="#0B1F3F"/>
+          <rect x="500" y="390" width="120" height="190" rx="52" fill="#0B1F3F"/>
+          <rect x="208" y="424" width="64" height="122" rx="32" fill="#1A5FF5"/>
+          <rect x="528" y="424" width="64" height="122" rx="32" fill="#1A5FF5"/>
+          <path d="M470 560 Q400 600 330 560" fill="none" stroke="#12305E" stroke-width="14" stroke-linecap="round"/></g>
+  <text x="40" y="758" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6B82">Sample illustration</text>
+  <text x="760" y="758" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6B82">Gaming Devices</text>
+</svg>

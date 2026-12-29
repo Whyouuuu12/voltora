@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Networking Devices category sample illustration">
+  <rect width="800" height="800" fill="#EEF3FA"/>
+  <circle cx="640" cy="150" r="130" fill="#DCE8FF" opacity="0.55"/>
+  <circle cx="120" cy="650" r="90" fill="#DCE8FF" opacity="0.4"/>
+  <g >
+          <line x1="290" y1="420" x2="232" y2="258" stroke="#0B1F3F" stroke-width="20" stroke-linecap="round"/>
+          <line x1="510" y1="420" x2="568" y2="258" stroke="#0B1F3F" stroke-width="20" stroke-linecap="round"/>
+          <rect x="220" y="410" width="360" height="120" rx="28" fill="#0B1F3F"/>
+          <rect x="260" y="448" width="90" height="12" rx="6" fill="#1A5FF5"/>
+          <circle cx="540" cy="470" r="12" fill="#DCE8FF"/>
+          <circle cx="506" cy="470" r="12" fill="#1A5FF5"/>
+          <path d="M310 230 Q400 150 490 230" fill="none" stroke="#1A5FF5" stroke-width="18" stroke-linecap="round"/>
+          <path d="M340 262 Q400 204 460 262" fill="none" stroke="#1A5FF5" stroke-width="18" stroke-linecap="round" opacity="0.65"/>
+          <circle cx="400" cy="292" r="14" fill="#1A5FF5"/></g>
+  <text x="40" y="758" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6B82">Sample illustration</text>
+  <text x="760" y="758" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6B82">Networking Devices category</text>
+</svg>

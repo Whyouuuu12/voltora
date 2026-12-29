@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Smartphones sample illustration">
+  <rect width="800" height="800" fill="#F5F7FB"/>
+  <circle cx="640" cy="150" r="130" fill="#C9DBFF" opacity="0.55"/>
+  <circle cx="120" cy="650" r="90" fill="#C9DBFF" opacity="0.4"/>
+  <g transform="rotate(-4 400 400)">
+          <rect x="270" y="160" width="260" height="450" rx="42" fill="#0B1F3F"/>
+          <rect x="306" y="200" width="140" height="140" rx="30" fill="#12305E"/>
+          <circle cx="350" cy="244" r="24" fill="#C9DBFF"/>
+          <circle cx="350" cy="244" r="10" fill="#12305E"/>
+          <circle cx="402" cy="244" r="24" fill="#1A5FF5"/>
+          <circle cx="402" cy="244" r="10" fill="#C9DBFF"/>
+          <circle cx="350" cy="296" r="24" fill="#1A5FF5"/>
+          <circle cx="350" cy="296" r="10" fill="#C9DBFF"/>
+          <circle cx="402" cy="296" r="12" fill="#C9DBFF" opacity="0.8"/>
+          <rect x="312" y="520" width="176" height="12" rx="6" fill="#C9DBFF" opacity="0.35"/>
+          <rect x="312" y="548" width="90" height="12" rx="6" fill="#C9DBFF" opacity="0.2"/></g>
+  <text x="40" y="758" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6B82">Sample illustration</text>
+  <text x="760" y="758" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6B82">Smartphones</text>
+</svg>

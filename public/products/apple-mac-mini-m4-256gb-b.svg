@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Desktop Computers sample illustration">
+  <rect width="800" height="800" fill="#F5F7FB"/>
+  <circle cx="640" cy="150" r="130" fill="#C9DBFF" opacity="0.55"/>
+  <circle cx="120" cy="650" r="90" fill="#C9DBFF" opacity="0.4"/>
+  <g transform="rotate(-4 400 400)">
+          <rect x="170" y="200" width="340" height="240" rx="18" fill="#12305E"/>
+          <rect x="188" y="218" width="304" height="184" rx="8" fill="#1A5FF5"/>
+          <circle cx="340" cy="310" r="56" fill="#F5F7FB" opacity="0.85"/>
+          <circle cx="340" cy="310" r="24" fill="#1A5FF5"/>
+          <rect x="325" y="436" width="30" height="70" fill="#12305E"/>
+          <rect x="260" y="502" width="160" height="18" rx="9" fill="#12305E"/>
+          <rect x="540" y="240" width="120" height="300" rx="20" fill="#0B1F3F"/>
+          <rect x="565" y="272" width="70" height="70" rx="14" fill="#F5F7FB" opacity="0.18"/>
+          <circle cx="600" cy="430" r="20" fill="#1A5FF5"/>
+          <rect x="565" y="480" width="70" height="10" rx="5" fill="#C9DBFF" opacity="0.4"/></g>
+  <text x="40" y="758" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6B82">Sample illustration</text>
+  <text x="760" y="758" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6B82">Desktop Computers</text>
+</svg>

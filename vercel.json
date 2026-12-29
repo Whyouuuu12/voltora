@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "regions": ["sin1"],
+  "crons": [
+    {
+      "path": "/api/cron/expire-orders",
+      "schedule": "*/5 * * * *"
+    }
+  ],
+  "functions": {
+    "src/app/api/payments/midtrans/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/cron/expire-orders/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}

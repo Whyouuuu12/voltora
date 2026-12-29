@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Laptops category sample illustration">
+  <rect width="800" height="800" fill="#EEF3FA"/>
+  <circle cx="640" cy="150" r="130" fill="#DCE8FF" opacity="0.55"/>
+  <circle cx="120" cy="650" r="90" fill="#DCE8FF" opacity="0.4"/>
+  <g >
+          <rect x="200" y="210" width="400" height="270" rx="18" fill="#0B1F3F"/>
+          <rect x="220" y="230" width="360" height="230" rx="10" fill="#1A5FF5"/>
+          <rect x="244" y="254" width="150" height="86" rx="8" fill="#EEF3FA" opacity="0.88"/>
+          <rect x="244" y="354" width="110" height="12" rx="6" fill="#EEF3FA" opacity="0.8"/>
+          <rect x="244" y="378" width="180" height="12" rx="6" fill="#EEF3FA" opacity="0.5"/>
+          <rect x="414" y="254" width="142" height="90" rx="8" fill="#0B1F3F" opacity="0.3"/>
+          <rect x="414" y="360" width="142" height="80" rx="8" fill="#0B1F3F" opacity="0.3"/>
+          <path d="M140 480 H660 L704 544 H96 Z" fill="#0B1F3F"/>
+          <rect x="332" y="502" width="136" height="10" rx="5" fill="#EEF3FA" opacity="0.45"/></g>
+  <text x="40" y="758" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6B82">Sample illustration</text>
+  <text x="760" y="758" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6B82">Laptops category</text>
+</svg>
